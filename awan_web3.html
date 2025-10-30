@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awan's World - Sarwan Aswari</title>
+    <link rel="stylesheet" href="awanweb.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <a href="#home" class="nav-item active"><i class="fas fa-home"></i> Beranda</a>
+        <a href="#about" class="nav-item"><i class="fas fa-user-graduate"></i> Profil & Pendidikan</a>
+        <a href="#hobbies" class="nav-item"><i class="fas fa-headphones"></i> Hobi & Musik</a>
+        <a href="#contact" class="nav-item"><i class="fas fa-envelope"></i> Kontak</a>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="hero-content">
+            <div class="profile-card">
+                
+                <img src="awan.jpg" alt="Foto Sarwan Aswari (Awan)" class="profile-photo">
+            </div>
+            <h1>Halo, Saya Sarwan Aswari</h1>
+            <h2>Panggil Saja Awan 👋</h2>
+            <p class="tagline">Mahasiswa Teknologi Informasi yang Suka Dengerin Musik dan Film!</p>
+            <button class="cta-button" onclick="document.getElementById('about').scrollIntoView({ behavior: 'smooth' });">Kenali Saya Lebih Dekat! <i class="fas fa-arrow-down"></i></button>
+        </div>
+    </header>
+
+    <section id="about" class="content-section">
+        <div class="container">
+            <h3><i class="fas fa-clipboard-list"></i> Profil & Pendidikan</h3>
+            <div class="info-grid">
+                
+                <div class="grid-item">
+                    <h4><i class="fas fa-address-card"></i> Data Diri Lengkap</h4>
+                    <p><strong>Nama Panggilan:</strong> Awan</p>
+                    <p><strong>Lahir:</strong> 20 Mei 2007</p>
+                    <p><strong>Tempat Lahir:</strong> RAHASIA</p>
+                    <p><strong>Agama:</strong> Islam</p>
+                    <p><strong>Golongan Darah:</strong> O</p>
+                </div>
+                
+                <div class="grid-item education-card">
+                    <h4><i class="fas fa-map-marker-alt"></i> Lokasi & Riwayat Sekolah</h4>
+                    <p><strong>Alamat:</strong> RAHASIA</p>
+                    <p><strong>RT/RW:</strong> RAHASIA </p>
+                    <p><strong>Kec./Kel.:</strong> Sandubaya/RAHASIA</p>
+                    <hr style="border-color: #555; margin: 10px 0;">
+                    <p><strong>SMA:</strong> SMAN 8 Mataram (SMANASTA)</p>
+                </div>
+                
+                <div class="grid-item education-card">
+                    <h4><i class="fas fa-university"></i> Status Pendidikan Saat Ini</h4>
+                    <p><strong>Institusi:</strong> Universitas Bumiora</p>
+                    <p><strong>Semester:</strong> 1 (Mahasiswa Aktif)</p>
+                    <p><strong>Fakultas:</strong> Teknik</p>
+                    <p><strong>Prodi:</strong> Teknologi Informasi</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="content-section alternate-bg">
+        <div class="container">
+            <h3><i class="fas fa-code"></i> Keahlian Teknis</h3>
+            <div class="skills-wrapper">
+                
+                <div class="skill-item">
+                    <h4>HTML5 & Semantics</h4>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-level="85" style="width: 0%;" id="skill-html">85%</div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <h4>CSS & Responsive Design</h4>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-level="75" style="width: 0%;" id="skill-css">75%</div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <h4>JavaScript (Basic)</h4>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-level="60" style="width: 0%;" id="skill-js">60%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="films" class="content-section">
+        <div class="container">
+            <h3><i class="fas fa-film"></i> Hobi Nonton Film</h3>
+            <div class="film-cards-wrapper">
+                
+                <div class="film-card">
+                    <h4>Film/Series Favorit Saya</h4>
+                    <p>Genre: Fiksi ilmiah, Fantasi, Horor</p>
+                    <p class="film-title">Stranger Things</p>
+                </div>
+
+                <div class="film-card">
+                    <h4>Terakhir Ditonton</h4>
+                    <p>Genre: Thriller / Mystery</p>
+                    <p class="film-title">Wednesday</p>
+                </div>
+
+                <div class="film-card coming-soon">
+                    <h4>Film/Series Berikutnya...</h4>
+                    <p class="film-title blink"><i class="fas fa-hourglass-half"></i> STRANGER THINGS SEASON 5!</p>
+                    <p style="font-size: 0.9em;">(26 NOVEMBER 2025)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hobbies" class="content-section alternate-bg">
+        <div class="container">
+            <h3><i class="fas fa-compact-disc"></i> Hobi & Musik Favorit</h3>
+            <div class="hobbies-flex">
+                <div class="hobby-item music">
+                    <h4>🎧 Musik & Film</h4>
+                    <p>Saya sangat menikmati mendengarkan musik dan menonton film. Genre musik yang paling sering saya dengar adalah K-Pop dan Lagu Barat.</p>
+                </div>
+                <div class="hobby-item kpop">
+                    <h4>⭐ K-Pop Favorit Saat Ini</h4>
+                    <ul>
+                        <li><i class="fas fa-heartbeat"></i> Boygroup: CORTIS (BIGHIT ENT.)</li>
+                        <li><i class="fas fa-heartbeat"></i> Girlgroup: NMIXX (JYP ENT.)</li>
+                    </ul>
+                </div>
+                <div class="hobby-item songs">
+    <h4>🔥 Lagu Pilihan Wajib Dengar</h4>
+    <div class="song-list">
+        <p>1. <a href="http://www.youtube.com/watch?v=EmeW6li6bbo" target="_blank" class="song-link">NMIXX - "Blue Valentine" <i class="fab fa-youtube"></i></a></p>
+
+        <p>2. <a href="http://www.youtube.com/watch?v=e2OpbOv_JiQ" target="_blank" class="song-link">CORTIS - "What You Want" <i class="fab fa-youtube"></i></a></p>
+    </div>
+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2025 Awan's World. Dibuat dengan kegabutan saja!.</p>
+        <div class="social-links">
+            
+            <a href="https://www.instagram.com/awannaone_" target="_blank" class="social-icon instagram-icon">
+                <i class="fab fa-instagram"></i> Instagram: @awannaone_
+            </a>
+
+            <a href="mailto:sarwan.aswari@bumiora.ac.id" class="social-icon email-icon">
+                <i class="fas fa-envelope"></i> sshoyou0@gmail.com
+            </a>
+            
+            <a href="https://line.me/ti/p/~mymomsaidimgenius" target="_blank" class="social-icon line-icon">
+                <i class="fab fa-line"></i> LINE ID: mymomsaidimgenius
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
